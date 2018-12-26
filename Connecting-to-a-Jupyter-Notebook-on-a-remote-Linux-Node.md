@@ -12,6 +12,6 @@ Launch a Jupyter Notebook without browser:
 
 >```ssh -N -L localhost:9998:localhost:9999 shong@slave4``` 
 
-Then, launch a browser and connect to the remote Jupyter Notebook through ```localhost:9998''' port
+Then, launch a browser and connect to the remote Jupyter Notebook through ```localhost:9998``` port
 
  
