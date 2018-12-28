@@ -8,7 +8,7 @@ Launch a Jupyter Notebook without browser:
 
 ### On the local 
 
-``SSH``` to the remote Linux Node as, 
+```SSH``` to the remote Linux Node as, 
 
 >```ssh -N -L localhost:9998:localhost:9999 shong@slave4``` 
 
