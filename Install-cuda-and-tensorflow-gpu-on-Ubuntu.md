@@ -9,13 +9,13 @@ sudo apt remove nvidia-*
 sudo apt update
 ```
 
-### Install the key 
+### Install the key, Add the repo, and Update the system
 ```
 sudo apt-key adv --fetch-keys  http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/7fa2af80.pub
 ```
-
-### Add the repo
 ```
 sudo bash -c 'echo "deb http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64 /" > /etc/apt/sources.list.d/cuda.list'
 ```
-
+```
+sudo apt update
+```
