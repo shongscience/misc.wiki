@@ -25,3 +25,11 @@ I prefer this for many reasons, not using `apt-get install`
 ```
 sudo sh ./NVIDIAxxxx.run --no-x-check
 ```
+
+### Install cuda-toolkit
+```
+sudo apt-get install nvidia-cuda-toolkit
+```
+
+
+
