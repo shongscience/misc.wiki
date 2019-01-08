@@ -19,3 +19,9 @@ sudo bash -c 'echo "deb http://developer.download.nvidia.com/compute/cuda/repos/
 ```
 sudo apt update
 ```
+
+### Optional: install Nvidia driver manually
+I prefer this for many reasons, not using `apt-get install` 
+```
+sudo sh ./NVIDIAxxxx.run --no-x-check
+```
