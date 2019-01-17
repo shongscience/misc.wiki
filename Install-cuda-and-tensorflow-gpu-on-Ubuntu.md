@@ -20,6 +20,9 @@ sudo bash -c 'echo "deb http://developer.download.nvidia.com/compute/cuda/repos/
 sudo apt update
 ```
 
+## Manual Installation, not `apt`ing
+I have followed [this link](https://medium.com/@cjanze/how-to-install-tensorflow-with-gpu-support-on-ubuntu-18-04-lts-with-cuda-10-nvidia-gpu-312a693744b5)
+
 ### Optional: install Nvidia driver manually
 I prefer this for many reasons, not using `apt-get install` 
 ```
@@ -30,9 +33,5 @@ To uninstall this driver,
 sudo sh ./NVIDIAxxxx.run --uninstall
 ```
 
-### Install cuda-toolkit
-```
-sudo apt-get install nvidia-cuda-toolkit
-```
 
 
