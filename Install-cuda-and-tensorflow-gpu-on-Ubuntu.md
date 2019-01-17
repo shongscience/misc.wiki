@@ -25,11 +25,14 @@ I prefer this for many reasons, not using `apt-get install`
 ```
 sudo sh ./NVIDIAxxxx.run --no-x-check
 ```
+To uninstall this driver, 
+```
+sudo sh ./NVIDIAxxxx.run --uninstall
+```
 
 ### Install cuda-toolkit
 ```
 sudo apt-get install nvidia-cuda-toolkit
 ```
-
 
 
