@@ -22,23 +22,20 @@ sudo apt update
 ## Manual Installation CUDA 10.0 on Ubuntu 16.04
 
 Since I am using RTX2070, I need to use CUDA 10.x. 
-I have followed [this link](https://computervisionpoints.com/2018/12/17/installation-of-nvidia-driver-and-cuda-10-0-in-ubuntu-16-04/)
 
- 
+Follow [this link](https://computervisionpoints.com/2018/12/17/installation-of-nvidia-driver-and-cuda-10-0-in-ubuntu-16-04/), until installing driver and cuda. 
+
+Then, follow [this link](https://medium.com/@cjanze/how-to-install-tensorflow-with-gpu-support-on-ubuntu-18-04-lts-with-cuda-10-nvidia-gpu-312a693744b5) for the rest including adding paths in `.bashrc` and building cuda examples. 
 
 
-## Manual Installation, not `apt`ing
-I have followed [this link](https://medium.com/@cjanze/how-to-install-tensorflow-with-gpu-support-on-ubuntu-18-04-lts-with-cuda-10-nvidia-gpu-312a693744b5)
-
-### Optional: install Nvidia driver manually
-I prefer this for many reasons, not using `apt-get install` 
+### Optional: some useful tips
+`--no-x-check` is sort of mandatory.  
 ```
 sudo sh ./NVIDIAxxxx.run --no-x-check
 ```
-To uninstall this driver, 
+To uninstall the manually installed driver, 
 ```
 sudo sh ./NVIDIAxxxx.run --uninstall
 ```
-
 
 
