@@ -21,9 +21,10 @@ sudo apt update
 ```
 ## Manual Installation CUDA 10.0 on Ubuntu 16.04
 
+Since I am using RTX2070, I need to use CUDA 10.x. 
 I have followed [this link](https://computervisionpoints.com/2018/12/17/installation-of-nvidia-driver-and-cuda-10-0-in-ubuntu-16-04/)
 
-
+ 
 
 
 ## Manual Installation, not `apt`ing
