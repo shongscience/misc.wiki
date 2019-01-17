@@ -19,6 +19,12 @@ sudo bash -c 'echo "deb http://developer.download.nvidia.com/compute/cuda/repos/
 ```
 sudo apt update
 ```
+## Manual Installation CUDA 10.0 on Ubuntu 16.04
+
+I have followed [this link](https://computervisionpoints.com/2018/12/17/installation-of-nvidia-driver-and-cuda-10-0-in-ubuntu-16-04/)
+
+
+
 
 ## Manual Installation, not `apt`ing
 I have followed [this link](https://medium.com/@cjanze/how-to-install-tensorflow-with-gpu-support-on-ubuntu-18-04-lts-with-cuda-10-nvidia-gpu-312a693744b5)
