@@ -4,7 +4,7 @@
 
 > [1] Install Ubuntu using `delete and install'. Then, select the entire SSD for Ubuntu to make its default partitions. 
 
-> [2] set up the ethernet, which need a manual settings, ip, mask, gateway. See the slave2 and slave3 parameters.
+> [2] set up the ethernet, which needs manual settings, ip, mask, gateway. See the slave2 and slave3 parameters.
 
 ## 2. Install CUDA and cuDNN
 
