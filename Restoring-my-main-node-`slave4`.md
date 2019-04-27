@@ -2,8 +2,8 @@
 
 ## 1. Install Ubuntu and Setup Ethernet 
 
-##### 1.1 Install Ubuntu using `delete and reinstall'. Then, select the entire SSD for Ubuntu to make its default partitions. 
+> 1.1 Install Ubuntu using `delete and install'. Then, select the entire SSD for Ubuntu to make its default partitions. 
 
-##### 1.2 set up the ethernet, which need a manual settings, ip, mask, gateway. See the slave2 and slave3 parameters.
+> 1.2 set up the ethernet, which need a manual settings, ip, mask, gateway. See the slave2 and slave3 parameters.
 
  
