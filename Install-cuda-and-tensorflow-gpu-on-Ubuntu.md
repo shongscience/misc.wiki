@@ -42,8 +42,15 @@ Then, follow [this link](https://medium.com/@cjanze/how-to-install-tensorflow-wi
 
 > [6] Now run the cuda pacakge again for cuda-tool-kits, 
 `sudo ./cuda_10.1.105_418.39_linux.run`. 
-Accept the EULA and choose the tool-kit-install only 
+Accept the EULA and choose the tool-kit-install only. Ignore any warnings or errors. 
 
+> [7] Restart and Edit bashrc, `sudo vim ~/.bashrc`, to add the below paths:
+```
+export PATH=/usr/local/cuda-10.1/bin${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda-10.1/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+```
+
+> [8] source the bashrc and run `nvcc -V` 
 
 
 
