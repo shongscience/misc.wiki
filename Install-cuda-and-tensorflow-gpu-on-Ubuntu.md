@@ -28,6 +28,9 @@ Follow [this link](https://computervisionpoints.com/2018/12/17/installation-of-n
 Then, follow [this link](https://medium.com/@cjanze/how-to-install-tensorflow-with-gpu-support-on-ubuntu-18-04-lts-with-cuda-10-nvidia-gpu-312a693744b5) for the rest including adding paths in `.bashrc` and building cuda examples. 
 
 ### Step-by-Step Instruction
+
+#### Installing Driver
+
 > [1] Download a driver package from [[nvidia repository]](https://developer.nvidia.com/cuda-downloads?target_os=Linux)
 
 > [2] Make the downloaded package executable, 
@@ -39,6 +42,8 @@ Then, follow [this link](https://medium.com/@cjanze/how-to-install-tensorflow-wi
 > [4] Install the driver first, `sudo ./NVIDIA-Linux-x86_64-418.39.run -–no-x-check`
 
 > [5] Restart and Check the driver, `nivida-smi`
+
+#### Installing CUDA Tool-kits
 
 > [6] Now run the cuda pacakge again for cuda-tool-kits, 
 `sudo ./cuda_10.1.105_418.39_linux.run`. 
@@ -57,6 +62,22 @@ export LD_LIBRARY_PATH=/usr/local/cuda-10.1/lib64${LD_LIBRARY_PATH:+:${LD_LIBRAR
 cd /home/shong/Downloads/cuda-samples
 make
 ```
+
+> [10] Run the deviceQuery, 
+
+```
+cd /home/shong/Downloads/cuda-samples/bin/
+./deviceQuery
+```
+
+#### Installing cuDNN
+
+> [11] Download cuDNN at [[Nvidia cuDNN Repository]](https://developer.nvidia.com/cudnn). You need a nvidia developer account; the registration is simple. 
+
+> [12] 
+
+#### Installing tensorflow-gpu
+
 
 
 
