@@ -27,7 +27,7 @@ Follow [this link](https://computervisionpoints.com/2018/12/17/installation-of-n
 
 Then, follow [this link](https://medium.com/@cjanze/how-to-install-tensorflow-with-gpu-support-on-ubuntu-18-04-lts-with-cuda-10-nvidia-gpu-312a693744b5) for the rest including adding paths in `.bashrc` and building cuda examples. 
 
-### Step-by-Step Instruction
+### Step-by-Step Instructions
 
 #### Installing Driver
 
