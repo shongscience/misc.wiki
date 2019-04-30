@@ -49,8 +49,15 @@ Accept the EULA and choose the tool-kit-install only. Ignore any warnings or err
 export PATH=/usr/local/cuda-10.1/bin${PATH:+:${PATH}}
 export LD_LIBRARY_PATH=/usr/local/cuda-10.1/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 ```
+> [8] Source the bashrc and Run `nvcc -V` 
 
-> [8] source the bashrc and run `nvcc -V` 
+> [9] Build CUDA examples, 
+
+```
+cd /home/shong/Downloads/cuda-samples
+make
+```
+
 
 
 
