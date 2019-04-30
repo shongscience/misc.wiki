@@ -74,13 +74,24 @@ cd /home/shong/Downloads/cuda-samples/bin/x86_64/linux/release
 
 > [11] Download cuDNN at [Nvidia cuDNN Repository](https://developer.nvidia.com/cudnn). You need a nvidia developer account; the registration is simple. I used my google account. 
 
-> [12] Download three `deb` 
+> [12] Download three `deb` to `~/Downloads/cudnn`
 
 ```
 - cuDNN Runtime Library for Ubuntu16.04 (Deb)
 - cuDNN Developer Library for Ubuntu16.04 (Deb)
 - cuDNN Code Samples and User Guide for Ubuntu16.04 (Deb)
 ```
+
+> [13] Manually install `deb`s 
+
+```
+$ cd ~/Downloads/cudnn
+$ sudo dpkg -i libcudnn7_7.5.1.10-1+cuda10.1_amd64.deb
+$ sudo dpkg -i libcudnn7-dev_7.5.1.10-1+cuda10.1_amd64.deb
+$ sudo dpkg -i libcudnn7-doc_7.5.1.10-1+cuda10.1_amd64.deb
+```
+
+> [14] Test cuDNN 
 
 
 
