@@ -31,7 +31,7 @@ Then, follow [this link](https://medium.com/@cjanze/how-to-install-tensorflow-wi
 
 #### Installing Driver
 
-> [1] Download a driver package from [[nvidia repository]](https://developer.nvidia.com/cuda-downloads?target_os=Linux)
+> [1] Download a driver package from [Nvidia Repository](https://developer.nvidia.com/cuda-downloads?target_os=Linux)
 
 > [2] Make the downloaded package executable, 
 ```sudo chmod +x cuda_10.1.105_418.39_linux.run``` 
@@ -72,7 +72,7 @@ cd /home/shong/Downloads/cuda-samples/bin/x86_64/linux/release
 
 #### Installing cuDNN
 
-> [11] Download cuDNN at [[Nvidia cuDNN Repository]](https://developer.nvidia.com/cudnn). You need a nvidia developer account; the registration is simple. 
+> [11] Download cuDNN at [Nvidia cuDNN Repository](https://developer.nvidia.com/cudnn). You need a nvidia developer account; the registration is simple. 
 
 > [12] 
 
