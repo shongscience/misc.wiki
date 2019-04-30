@@ -93,7 +93,12 @@ $ sudo dpkg -i libcudnn7-doc_7.5.1.10-1+cuda10.1_amd64.deb
 
 > [14] Test cuDNN 
 
-
+```
+$ cp -r /usr/src/cudnn_samples_v7/ $HOME
+$ cd $HOME/cudnn_samples_v7/mnistCUDNN
+$ make clean && make
+$ ./mnistCUDNN
+```
 
 #### Installing tensorflow-gpu
 
