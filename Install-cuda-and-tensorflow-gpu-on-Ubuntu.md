@@ -38,6 +38,10 @@ Then, follow [this link](https://medium.com/@cjanze/how-to-install-tensorflow-wi
 
 > [5] Restart and Check the driver, `nivida-smi`
 
+> [6] Now run the cuda pacakge again for cuda-tool-kits, `sudo ./cuda_10.1.105_418.39_linux.run`. Accept the EULA and choose the tool-kit-install only 
+
+
+
 
 ### Optional: some useful tips
 `--no-x-check` is sort of mandatory.  
