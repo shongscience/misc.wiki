@@ -100,8 +100,11 @@ $ make clean && make
 $ ./mnistCUDNN
 ```
 
-#### Installing tensorflow-gpu
+#### `conda` tensorflow-gpu environment
 
+```
+$ conda create -n tfgpu python=2.7 keras tensorflow-gpu pandas matplotlib jupyter nb_conda
+```
 
 
 
