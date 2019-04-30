@@ -29,7 +29,10 @@ Then, follow [this link](https://medium.com/@cjanze/how-to-install-tensorflow-wi
 
 ### Step-by-Step Instruction
 > [1] Download a driver package from [[nvidia repository]](https://developer.nvidia.com/cuda-downloads?target_os=Linux)
-> [2] 
+
+> [2] Run `sudo sh cuda_10.1.105_418.39_linux.run --no-x-check` 
+
+
 
 
 ### Optional: some useful tips
