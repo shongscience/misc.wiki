@@ -19,7 +19,7 @@ sudo bash -c 'echo "deb http://developer.download.nvidia.com/compute/cuda/repos/
 ```
 sudo apt update
 ```
-## Manual Installation CUDA 10.0 on Ubuntu 16.04
+## Manual Installation CUDA 10.1 on Ubuntu 16.04
 
 Since I am using RTX2070, I need to use CUDA 10.x. 
 
@@ -66,7 +66,7 @@ make
 > [10] Run the deviceQuery, 
 
 ```
-cd /home/shong/Downloads/cuda-samples/bin/
+cd /home/shong/Downloads/cuda-samples/bin/x86_64/linux/release
 ./deviceQuery
 ```
 
