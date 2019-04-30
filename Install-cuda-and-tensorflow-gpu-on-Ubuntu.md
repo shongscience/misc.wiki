@@ -72,9 +72,17 @@ cd /home/shong/Downloads/cuda-samples/bin/x86_64/linux/release
 
 #### Installing cuDNN
 
-> [11] Download cuDNN at [Nvidia cuDNN Repository](https://developer.nvidia.com/cudnn). You need a nvidia developer account; the registration is simple. 
+> [11] Download cuDNN at [Nvidia cuDNN Repository](https://developer.nvidia.com/cudnn). You need a nvidia developer account; the registration is simple. I used my google account. 
 
-> [12] 
+> [12] Download three `deb` 
+
+```
+- cuDNN Runtime Library for Ubuntu16.04 (Deb)
+- cuDNN Developer Library for Ubuntu16.04 (Deb)
+- cuDNN Code Samples and User Guide for Ubuntu16.04 (Deb)
+```
+
+
 
 #### Installing tensorflow-gpu
 
