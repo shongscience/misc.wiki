@@ -140,21 +140,7 @@ $ sudo ln -s /usr/bin/gcc-6 /usr/local/cuda/bin/gcc
 $ sudo ln -s /usr/bin/g++-6 /usr/local/cuda/bin/g++
 ```
 
-Disable `nouveau`
-
-Create a `conf` file as:
-```
-$ sudo nano /etc/modprobe.d/blacklist-nouveau.conf
-```
-Add these lines:
-```
-blacklist nouveau
-options nouveau modeset=0
-```
-```
-sudo update-initramfs -u
-```
-then, reboot
+#### Installing Driver
 
 > [1] Download a driver package from [Nvidia Repository](https://developer.nvidia.com/cuda-downloads?target_os=Linux)
 
@@ -172,3 +158,22 @@ $ ./cuda_10.2.89_440.33.01_linux.run --extract=/home/shong/Downloads
 > [3] Install the driver first, `sudo ./NVIDIA-Linux-x86_64-440.33.01.run --no-x-check`
 
 > [4] Restart and Check the driver, `nivida-smi`
+
+#### To disable `nouveau`
+
+> Create a `conf` file as:
+```
+$ sudo nano /etc/modprobe.d/blacklist-nouveau.conf
+```
+> Add these lines:
+```
+blacklist nouveau
+options nouveau modeset=0
+```
+```
+$ sudo update-initramfs -u
+```
+> then, reboot
+
+#### Installing CUDA Toolkits
+
