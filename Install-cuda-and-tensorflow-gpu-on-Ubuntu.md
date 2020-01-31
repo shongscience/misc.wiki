@@ -149,6 +149,6 @@ $ sudo chmod +x ./cuda_10.2.89_440.33.01_linux.run
 $ ./cuda_10.2.89_440.33.01_linux.run --extract=/home/shong/Downloads
 ```
 
-> [3] Install the driver first, `sudo ./NVIDIA-Linux-x86_64-440.33.01.run -–no-x-check`
+> [3] Install the driver first, `sudo ./NVIDIA-Linux-x86_64-440.33.01.run --no-x-check`
 
 > [4] Restart and Check the driver, `nivida-smi`
