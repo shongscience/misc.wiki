@@ -140,6 +140,22 @@ $ sudo ln -s /usr/bin/gcc-6 /usr/local/cuda/bin/gcc
 $ sudo ln -s /usr/bin/g++-6 /usr/local/cuda/bin/g++
 ```
 
+Disable `nouveau`
+
+Create a `conf` file as:
+```
+$ sudo nano /etc/modprobe.d/blacklist-nouveau.conf
+```
+Add these lines:
+```
+blacklist nouveau
+options nouveau modeset=0
+```
+```
+sudo update-initramfs -u
+```
+then, reboot
+
 > [1] Download a driver package from [Nvidia Repository](https://developer.nvidia.com/cuda-downloads?target_os=Linux)
 
 ```
