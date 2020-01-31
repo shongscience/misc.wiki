@@ -120,3 +120,12 @@ sudo sh ./NVIDIAxxxx.run --uninstall
 ```
 
 
+## Install cuda for Ubuntu 18.04
+### Step-by-Step Instructions
+
+> [1] Download a driver package from [Nvidia Repository](https://developer.nvidia.com/cuda-downloads?target_os=Linux)
+
+```
+$ wget http://developer.download.nvidia.com/compute/cuda/10.2/Prod/local_installer/cuda_10.2.89_440.33.01_linux.run
+$ sudo sh cuda_10.2.89_440.33.01_linux.run
+```
