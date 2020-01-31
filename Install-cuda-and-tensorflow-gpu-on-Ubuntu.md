@@ -201,4 +201,32 @@ make -k
 cd /home/shong/Downloads/cuda-samples/bin/x86_64/linux/release
 ./deviceQuery
 ```
+#### Installing cuDNN
 
+> [11] Download cuDNN at [Nvidia cuDNN Repository](https://developer.nvidia.com/cudnn). You need a nvidia developer account; the registration is simple. I used my google account, prolle..  
+
+> [12] Download three `deb` to `~/Downloads/cudnn`
+
+```
+- cuDNN Runtime Library for Ubuntu18.04 (Deb)
+- cuDNN Developer Library for Ubuntu18.04 (Deb)
+- cuDNN Code Samples and User Guide for Ubuntu18.04 (Deb)
+```
+
+> [13] Manually install `deb`s 
+
+```
+$ cd ~/Downloads/cudnn
+$ sudo dpkg -i libcudnn7_7.6.5.32-1+cuda10.2_amd64.deb
+$ sudo dpkg -i libcudnn7-dev_7.6.5.32-1+cuda10.2_amd64.deb
+$ sudo dpkg -i libcudnn7-doc_7.6.5.32-1+cuda10.2_amd64.deb
+```
+
+> [14] Test cuDNN 
+
+```
+$ cp -r /usr/src/cudnn_samples_v7/ $HOME
+$ cd $HOME/cudnn_samples_v7/mnistCUDNN
+$ make clean && make
+$ ./mnistCUDNN
+```
