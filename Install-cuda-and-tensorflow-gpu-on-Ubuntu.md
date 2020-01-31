@@ -192,7 +192,7 @@ export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib64${LD_LIBRARY_PATH:+:${LD_LIBRAR
 
 ```
 cd /home/shong/Downloads/cuda-samples
-make
+make -k
 ```
 
 > [10] Run the deviceQuery, 
