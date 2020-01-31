@@ -177,3 +177,28 @@ $ sudo update-initramfs -u
 
 #### Installing CUDA Toolkits
 
+> [6] Now run the cuda pacakge again for cuda-tool-kits, 
+`sudo ./cuda_10.2.89_440.33.01_linux.run`. 
+Accept the EULA and choose the tool-kit-install only. Ignore any warnings or errors. 
+
+> [7] Restart and Edit bashrc, `sudo vim ~/.bashrc`, to add the below paths:
+```
+export PATH=/usr/local/cuda-10.2/bin${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+```
+> [8] Source the bashrc and Run `nvcc -V` 
+
+> [9] Build CUDA examples, 
+
+```
+cd /home/shong/Downloads/cuda-samples
+make
+```
+
+> [10] Run the deviceQuery, 
+
+```
+cd /home/shong/Downloads/cuda-samples/bin/x86_64/linux/release
+./deviceQuery
+```
+
