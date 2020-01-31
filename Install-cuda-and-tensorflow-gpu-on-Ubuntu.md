@@ -124,6 +124,7 @@ sudo sh ./NVIDIAxxxx.run --uninstall
 ### Step-by-Step Instructions
 > [0] Prerequisites :
 ```
+$ sudo apt-get install build-essential
 $ sudo apt install openssh-server
 ```
 
