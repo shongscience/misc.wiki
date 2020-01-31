@@ -123,6 +123,9 @@ sudo sh ./NVIDIAxxxx.run --uninstall
 ## Install cuda for Ubuntu 18.04
 ### Step-by-Step Instructions
 > [0] Prerequisites :
+```
+$ sudo apt install openssh-server
+```
 
 ```
 $ sudo apt install gcc
