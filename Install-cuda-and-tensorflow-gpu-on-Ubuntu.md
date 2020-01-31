@@ -125,8 +125,15 @@ sudo sh ./NVIDIAxxxx.run --uninstall
 > [0] Prerequisites :
 
 ```
+$ sudo apt install gcc
+$ sudo apt install g++
+```
+Or, if you need a specific version,
+```
 $ sudo apt install gcc-6
 $ sudo apt install g++-6
+$ sudo ln -s /usr/bin/gcc-6 /usr/local/cuda/bin/gcc
+$ sudo ln -s /usr/bin/g++-6 /usr/local/cuda/bin/g++
 ```
 
 > [1] Download a driver package from [Nvidia Repository](https://developer.nvidia.com/cuda-downloads?target_os=Linux)
