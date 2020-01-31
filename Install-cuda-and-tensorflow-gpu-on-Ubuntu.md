@@ -148,3 +148,7 @@ $ wget http://developer.download.nvidia.com/compute/cuda/10.2/Prod/local_install
 $ sudo chmod +x ./cuda_10.2.89_440.33.01_linux.run
 $ ./cuda_10.2.89_440.33.01_linux.run --extract=/home/shong/Downloads
 ```
+
+> [3] Install the driver first, `sudo ./NVIDIA-Linux-x86_64-418.39.run -–no-x-check`
+
+> [4] Restart and Check the driver, `nivida-smi`
