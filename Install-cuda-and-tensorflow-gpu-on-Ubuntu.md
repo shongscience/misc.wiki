@@ -137,4 +137,8 @@ sudo apt install gcc-6
 $ wget http://developer.download.nvidia.com/compute/cuda/10.2/Prod/local_installer/cuda_10.2.89_440.33.01_linux.run
 ```
 
-> [2] Change the file as executable and extract them  
+> [2] Make it executable and extract driver files
+  
+$ sudo chmod +x ./cuda_10.2.89_440.33.01_linux.run
+$ ./cuda_10.2.89_440.33.01_linux.run --extract=/home/shong/Downloads
+
