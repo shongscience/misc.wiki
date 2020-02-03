@@ -2,6 +2,8 @@
 
 > **You must check which CUDA is compatible with your TF version**. For example, TF1.15 needs CUDA.10.0. Other CUDAs will produce compatible issues. 
 
+Here is [the compatibility table](https://www.tensorflow.org/install/source#linux).
+
 ### Cleaning up before the install 
 
 ```
