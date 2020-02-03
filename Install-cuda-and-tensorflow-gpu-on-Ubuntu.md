@@ -230,3 +230,11 @@ $ cd $HOME/cudnn_samples_v7/mnistCUDNN
 $ make clean && make
 $ ./mnistCUDNN
 ```
+#### Install anaconda 
+
+Download anaconda from [https://repo.continuum.io/archive/](https://repo.continuum.io/archive/)
+
+```bash
+$ cd ~/Downloads
+$ bash Anaconda2-5.1.0-Linux-x86_64.sh -b -p ~/anaconda2
+```
