@@ -1,6 +1,6 @@
 ## Bought a new GPU?, then let's do this for enabling `tensorflow-gpu` 
 
-> **You must check which CUDA is compatible with your TF version**
+> **You must check which CUDA is compatible with your TF version**. For example, TF1.15 needs CUDA.10.0. Other CUDAs will produce compatible issues. 
 
 ### Cleaning up before the install 
 
