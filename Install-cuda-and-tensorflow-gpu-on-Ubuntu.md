@@ -1,5 +1,7 @@
 ## Bought a new GPU?, then let's do this for enabling `tensorflow-gpu` 
 
+> **You must check which CUDA is compatible with your TF version**
+
 ### Cleaning up before the install 
 
 ```
