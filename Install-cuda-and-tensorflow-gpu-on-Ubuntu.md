@@ -121,6 +121,12 @@ To uninstall the manually installed driver,
 sudo sh ./NVIDIAxxxx.run --uninstall
 ```
 
+To uninstall CUDA Toolkits, 
+```
+cd /usr/local/cuda-10.2/bin
+chmod +x uninstall_cuda_10.2.pl
+sudo ./uninstall_cuda_10.2.pl
+```
 
 ## Install cuda for Ubuntu 18.04
 ### Step-by-Step Instructions
