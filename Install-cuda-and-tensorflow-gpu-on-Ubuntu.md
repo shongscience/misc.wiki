@@ -130,6 +130,8 @@ chmod +x uninstall_cuda_10.2.pl
 sudo ./uninstall_cuda_10.2.pl
 ```
 
+To `pip` install in a conda environment, see [this link](https://www.anaconda.com/using-pip-in-a-conda-environment/)
+
 ## Install cuda for Ubuntu 18.04
 ### Step-by-Step Instructions
 > [0] Prerequisites :
