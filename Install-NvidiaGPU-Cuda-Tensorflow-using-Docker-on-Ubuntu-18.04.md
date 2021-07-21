@@ -1,6 +1,6 @@
 ### 1. Install Ubuntu and `nvidia-smi`
 
-First, we need `nvidia-smi` by installing nvidia-driver. 
+First, we need `nvidia-smi` by installing an nvidia-driver. 
 
 Follow this, 
 > [1] Download a driver package from [Nvidia Repository](https://developer.nvidia.com/cuda-downloads?target_os=Linux)\
