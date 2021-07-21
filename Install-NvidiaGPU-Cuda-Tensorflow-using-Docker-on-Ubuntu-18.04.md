@@ -1,4 +1,4 @@
-### 1. Install `nvidia-smi`
+## 1. Install `nvidia-smi`
 
 First, we need `nvidia-smi` by installing an nvidia-driver. 
 
@@ -11,3 +11,6 @@ Follow this,
 > [4] Install the driver first, `sudo ./NVIDIA-Linux-x86_64-418.39.run -–no-x-check` \
 > [5] Restart and Check the driver, `nivida-smi`
 
+### Misc. 
+
+Let's enable `vncserver` to allow vnc access 
