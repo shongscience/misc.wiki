@@ -1,4 +1,4 @@
-### 1. Install Ubuntu and `nvidia-smi`
+### 1. Install `nvidia-smi`
 
 First, we need `nvidia-smi` by installing an nvidia-driver. 
 
