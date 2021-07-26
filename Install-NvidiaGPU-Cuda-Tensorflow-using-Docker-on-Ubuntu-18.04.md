@@ -25,3 +25,7 @@ Follow this,
 
 Let's enable `vncserver` to allow vnc access 
 See [this link](https://www.teknotut.com/en/install-vnc-server-with-gnome-display-on-ubuntu-18-04/)
+
+## 2. Install `docker` 
+
+tba
