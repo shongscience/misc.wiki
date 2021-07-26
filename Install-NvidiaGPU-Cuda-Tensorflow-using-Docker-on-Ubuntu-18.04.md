@@ -26,7 +26,7 @@ Follow this,
 Let's enable `vncserver` to allow vnc access 
 See [this link](https://www.teknotut.com/en/install-vnc-server-with-gnome-display-on-ubuntu-18-04/)
 
-## 2. Install `docker` and Pull `nvidia/cuda` images
+## 2. Install `docker` and `nvidia-docker`
 
 I followed [this korean blog](https://eungbean.github.io/2018/11/09/Ubuntu-Installation2-3/)
 
