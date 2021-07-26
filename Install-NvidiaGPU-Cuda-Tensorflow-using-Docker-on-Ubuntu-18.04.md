@@ -1,3 +1,12 @@
+### 0. Cleaning up before the install 
+
+```
+sudo rm /etc/apt/sources.list.d/cuda*
+sudo apt remove nvidia-cuda-toolkit
+sudo apt remove nvidia-*
+sudo apt update
+```
+
 ### 1. Install `nvidia-smi`
 
 First, we need `nvidia-smi` by installing an nvidia-driver. 
@@ -13,6 +22,6 @@ Follow this,
 
 #### Misc. 
 
-Let's enable `vncserver` to allow vnc access 
 
+Let's enable `vncserver` to allow vnc access 
 See [this link](https://www.teknotut.com/en/install-vnc-server-with-gnome-display-on-ubuntu-18-04/)
