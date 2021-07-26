@@ -73,3 +73,6 @@ sudo usermod -aG docker $USER # for the current user
 sudo usermod -aG docker your-user # for *your-user* 
 ```
 
+### 2.2 Install `nvidia-docker`
+
+tba
