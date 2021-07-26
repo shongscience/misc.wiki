@@ -67,8 +67,9 @@ sudo apt-get install docker-ce
 sudo docker run hello-world
 ```
 
-If you want to skip `sudo` for `docker` commands, 
+If you want to skip typing `sudo` for `docker` commands, 
 ```
 sudo usermod -aG docker $USER # for the current user
 sudo usermod -aG docker your-user # for *your-user* 
 ```
+
