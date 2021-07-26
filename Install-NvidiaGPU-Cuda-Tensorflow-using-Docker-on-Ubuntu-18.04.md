@@ -20,7 +20,7 @@ Follow this,
 > [4] Install the driver first, `sudo ./NVIDIA-Linux-x86_64-418.39.run -–no-x-check` \
 > [5] Restart and Check the driver, `nivida-smi`
 
-#### Misc. 
+##### Misc. 
 
 
 Let's enable `vncserver` to allow vnc access 
