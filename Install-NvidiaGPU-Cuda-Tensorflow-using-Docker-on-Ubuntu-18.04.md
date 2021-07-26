@@ -28,4 +28,4 @@ See [this link](https://www.teknotut.com/en/install-vnc-server-with-gnome-displa
 
 ## 2. Install `docker` 
 
-I followed (this korean blog)[https://eungbean.github.io/2018/11/09/Ubuntu-Installation2-3/]
+I followed [this korean blog](https://eungbean.github.io/2018/11/09/Ubuntu-Installation2-3/)
