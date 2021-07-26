@@ -32,6 +32,7 @@ I followed [this korean blog](https://eungbean.github.io/2018/11/09/Ubuntu-Insta
 
 ### 2.1 Install `docker`
 
+Follow this, 
 ```
 #Update the apt package index:
 sudo apt-get update
@@ -64,4 +65,10 @@ sudo apt-get install docker-ce
 
 #Verify that Docker CE is installed correctly by running the hello-world image.
 sudo docker run hello-world
+```
+
+If you want to skip `sudo` for `docker` commands, 
+```
+sudo usermod -aG docker $USER # for the current user
+sudo usermod -aG docker your-user # for *your-user* 
 ```
