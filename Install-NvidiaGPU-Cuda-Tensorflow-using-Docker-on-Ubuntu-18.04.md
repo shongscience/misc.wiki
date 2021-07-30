@@ -96,3 +96,25 @@ sudo pkill -SIGHUP dockerd
 # Test nvidia-smi with the latest official CUDA image .. at the moment cuda=11.x
 sudo docker run --runtime=nvidia --rm nvidia/cuda:11.0-base nvidia-smi
 ```
+
+
+### 2.2 Install `tensorflow-docker`
+```
+#docker pull
+#sudo docker pull tensorflow/tensorflow[:tag] [command]
+sudo docker pull tensorflow/tensorflow:latest-devel-gpu-py3
+
+#설치 확인
+docker run --runtime=nvidia -it --rm tensorflow/tensorflow:latest-devel-gpu-py3 \
+   python -c "import tensorflow as tf; tf.enable_eager_execution(); print(tf.reduce_sum(tf.random_normal([1000, 1000])))"
+
+##docker 실행
+#docker run [-it] [--rm] [-p hostPort:containerPort] tensorflow/tensorflow[:tag] [command]
+sudo nvidia-docker run -it -p 8888:8888 -p 6006:6006 -h tensorflow --name tensorflow tensorflow/tensorflow:latest-devel-gpu-py3
+##[-it]: interactive와 pseudo-tty로 bash shell을 사용하는 옵션
+##[--p]: <local port>:<container>의 포트를 연결시켜주는 옵션
+##[--h]: host 이름
+##[--name]: container 이름
+##[--v]: container의 local저장소를 연결해주는 옵션. -v <local volume>:<container volume>
+```
+
