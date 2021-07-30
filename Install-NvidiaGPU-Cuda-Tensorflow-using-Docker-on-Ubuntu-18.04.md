@@ -105,6 +105,9 @@ sudo docker run --rm --gpus all nvidia/cuda:11.0-base nvidia-smi
 ### 2.2 Install `tensorflow-docker`
 Follow [this tensorflow-docker webpage](https://www.tensorflow.org/install/docker). 
 
+Caution : 
+"Take note of your Docker version with docker -v. Versions earlier than 19.03 require nvidia-docker2 and the --runtime=nvidia flag. On versions including and after 19.03, you will use the nvidia-container-toolkit package and the --gpus all flag. Both options are documented on the page linked above."
+
 ```
 #docker pull
 #sudo docker pull tensorflow/tensorflow[:tag] [command]
