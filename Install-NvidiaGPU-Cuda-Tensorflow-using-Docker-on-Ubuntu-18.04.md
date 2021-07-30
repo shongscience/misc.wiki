@@ -84,20 +84,21 @@ docker volume ls -q -f driver=nvidia-docker | xargs -r -I{} -n1 docker ps -q -a 
 
 sudo apt-get purge -y nvidia-docker
 
-# Add the package repositories
-curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | \
-  sudo apt-key add -
-distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
-curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | \
+# Setup the stable repository and the GPG key:
+distribution=$(. /etc/os-release;echo $ID$VERSION_ID) \
+   && curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add - \
+   && curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | \
 sudo tee /etc/apt/sources.list.d/nvidia-docker.list
+
+# Install the nvidia-docker2 package (and dependencies) after updating the package listing:
 sudo apt-get update
-
-# Install nvidia-docker2 and reload the Docker daemon configuration
 sudo apt-get install -y nvidia-docker2
-sudo pkill -SIGHUP dockerd
 
-# Test nvidia-smi with the latest official CUDA image .. at the moment cuda=11.x
-sudo docker run --runtime=nvidia --rm nvidia/cuda:11.0-base nvidia-smi
+# Restart the Docker daemon to complete the installation after setting the default runtime:
+sudo systemctl restart docker
+
+# Test nvidia-smi with a base CUDA container:
+sudo docker run --rm --gpus all nvidia/cuda:11.0-base nvidia-smi
 ```
 
 
