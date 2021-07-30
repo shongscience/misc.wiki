@@ -111,11 +111,13 @@ Caution :
 ```
 #docker pull
 #sudo docker pull tensorflow/tensorflow[:tag] [command]
-sudo docker pull tensorflow/tensorflow:latest-devel-gpu-py3
+docker pull tensorflow/tensorflow                     # latest stable release
+docker pull tensorflow/tensorflow:devel-gpu           # nightly dev release w/ GPU support
+docker pull tensorflow/tensorflow:latest-gpu-jupyter  # latest release w/ GPU support and Jupyter
 
 #설치 확인
-docker run --runtime=nvidia -it --rm tensorflow/tensorflow:latest-devel-gpu-py3 \
-   python -c "import tensorflow as tf; tf.enable_eager_execution(); print(tf.reduce_sum(tf.random_normal([1000, 1000])))"
+docker run -it --rm tensorflow/tensorflow \
+   python -c "import tensorflow as tf; print(tf.reduce_sum(tf.random.normal([1000, 1000])))"
 
 ##docker 실행
 #docker run [-it] [--rm] [-p hostPort:containerPort] tensorflow/tensorflow[:tag] [command]
