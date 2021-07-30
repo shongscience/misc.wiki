@@ -28,7 +28,8 @@ See [this link](https://www.teknotut.com/en/install-vnc-server-with-gnome-displa
 
 ## 2. Install `docker` and `nvidia-docker`
 
-I followed [this korean blog](https://eungbean.github.io/2018/11/09/Ubuntu-Installation2-3/)
+I followed [this korean blog](https://eungbean.github.io/2018/11/09/Ubuntu-Installation2-3/) for this docker installation. 
+But, for `nvidia-docker`, do not follow this blog, since it is outdated. 
 
 ### 2.1 Install `docker`
 
@@ -74,6 +75,8 @@ sudo usermod -aG docker your-user # for *your-user*
 ```
 
 ### 2.2 Install `nvidia-docker`
+Follow [this official nvidia-docker website](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker), because, after the docker version 19.x, nvidia has used NIVIDA Container Toolkit, not nvidia-runtime. 
+
 
 ```
 # If you have nvidia-docker 1.0 installed: we need to remove it and all existing GPU containers
