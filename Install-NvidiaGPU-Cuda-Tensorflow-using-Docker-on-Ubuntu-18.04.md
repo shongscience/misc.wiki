@@ -75,7 +75,7 @@ sudo usermod -aG docker your-user # for *your-user*
 ```
 
 ### 2.2 Install `nvidia-docker`
-Follow [this official nvidia-docker website](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker), because, after the docker version 19.x, nvidia has used NIVIDA Container Toolkit, not nvidia-runtime. 
+Follow [this official nvidia-docker website](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker), because nvidia has used NIVIDA Container Toolkit, not nvidia-runtime, since the docker version 19.x.   
 
 
 ```
