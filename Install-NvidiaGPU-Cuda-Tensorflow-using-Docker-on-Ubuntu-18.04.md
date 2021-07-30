@@ -103,6 +103,8 @@ sudo docker run --rm --gpus all nvidia/cuda:11.0-base nvidia-smi
 
 
 ### 2.2 Install `tensorflow-docker`
+Follow [this tensorflow-docker webpage](https://www.tensorflow.org/install/docker). 
+
 ```
 #docker pull
 #sudo docker pull tensorflow/tensorflow[:tag] [command]
