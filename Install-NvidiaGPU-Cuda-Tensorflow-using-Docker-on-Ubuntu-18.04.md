@@ -147,5 +147,10 @@ jupyter notebook --no-browser \
 --ip=0.0.0.0 \
 --allow-root \
 --NotebookApp.token= --notebook-dir='/data'
+
+# Some more commands options
+docker run -it -p 8888:8888 -h tfgpu --name tfgpu --rm tensorflow/tensorflow:latest-gpu-jupyter jupyter notebook --no-browser --ip=0.0.0.0 --allow-root
+
+
 ```
 
