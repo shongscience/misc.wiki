@@ -116,12 +116,12 @@ docker pull tensorflow/tensorflow:devel-gpu           # nightly dev release w/ G
 docker pull tensorflow/tensorflow:latest-gpu-jupyter  # latest release w/ GPU support and Jupyter
 
 #설치 확인
-docker run -it --rm tensorflow/tensorflow \
+docker run -it --rm -gpu all tensorflow/tensorflow:latest-gpu \
    python -c "import tensorflow as tf; print(tf.reduce_sum(tf.random.normal([1000, 1000])))"
 
 ##docker 실행
 #docker run [-it] [--rm] [-p hostPort:containerPort] tensorflow/tensorflow[:tag] [command]
-sudo nvidia-docker run -it -p 8888:8888 -p 6006:6006 -h tensorflow --name tensorflow tensorflow/tensorflow:latest-devel-gpu-py3
+sudo docker run -it -gpu all -p 8888:8888 -p 6006:6006 -h tensorflow --name tensorflow tensorflow/tensorflow:latest-devel-gpu-py3
 ##[-it]: interactive와 pseudo-tty로 bash shell을 사용하는 옵션
 ##[--p]: <local port>:<container>의 포트를 연결시켜주는 옵션
 ##[--h]: host 이름
@@ -136,7 +136,7 @@ docker pull ufoym/deepo:all-py36-jupyter
 mkdir /docker/data
 
 #이미지 실행하기
-nvidia-docker run -it \
+docker run -it -gpu all \
 -p 8888:8888 \
 -p 6006:6006 \
 -h tf2j \
