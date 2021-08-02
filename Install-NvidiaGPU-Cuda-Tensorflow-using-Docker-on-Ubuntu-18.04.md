@@ -127,5 +127,25 @@ sudo nvidia-docker run -it -p 8888:8888 -p 6006:6006 -h tensorflow --name tensor
 ##[--h]: host 이름
 ##[--name]: container 이름
 ##[--v]: container의 local저장소를 연결해주는 옵션. -v <local volume>:<container volume>
+
+###### One possible docker command for Jupyter Notebook 
+#jupyer가 지원되는 이미지 불러오기
+docker pull ufoym/deepo:all-py36-jupyter
+
+#폴더만들기
+mkdir /docker/data
+
+#이미지 실행하기
+nvidia-docker run -it \
+-p 8888:8888 \
+-p 6006:6006 \
+-h tf2j \
+--name tf2j \
+-v ~/docker:/data \
+--ipc=host ufoym/deepo:all-py36-jupyter \
+jupyter notebook --no-browser \
+--ip=0.0.0.0 \
+--allow-root \
+--NotebookApp.token= --notebook-dir='/data'
 ```
 
