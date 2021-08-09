@@ -156,9 +156,16 @@ docker run -it -p 8888:8888 -h tfgpu --name tfgpu --rm tensorflow/tensorflow:lat
 
 ### 3. Useful Docker Commands 
 
-commit the container `tfgpu` to an image `mytfgpu/jupyter:1.0` with the author `-a "shong"` and message `-m "mytfgpu"` 
+* commit the container `tfgpu` to an image `mytfgpu/jupyter:1.0` with the author `-a "shong"` and message `-m "mytfgpu"` 
 ```
 $ docker commit -a "shong" -m "mytfgpu" tfgpu mytfgpu/jupyter:1.0
 ```
-
-
+then, a new image will be created as 
+```
+shong@slave1:~$ docker images
+REPOSITORY              TAG                  IMAGE ID       CREATED              SIZE
+mytfgpu/jupyter         1.0                  e306e938a24f   About a minute ago   8.76GB
+tensorflow/tensorflow   latest-gpu-jupyter   346d69d2c7f8   2 months ago         5.91GB
+hello-world             latest               d1165f221234   5 months ago         13.3kB
+nvidia/cuda             11.0-base            2ec708416bb8   11 months ago        122MB
+```
