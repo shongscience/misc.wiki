@@ -154,3 +154,11 @@ docker run -it -p 8888:8888 -h tfgpu --name tfgpu --rm tensorflow/tensorflow:lat
 
 ```
 
+### 3. Useful Docker Commands 
+
+commit the container `tfgpu` to an image `mytfgpu/jupyter:1.0` with the author `-a "shong"` and message `-m "mytfgpu"` 
+```
+$ docker commit -a "shong" -m "mytfgpu" tfgpu mytfgpu/jupyter:1.0
+```
+
+
