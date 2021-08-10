@@ -150,8 +150,21 @@ jupyter notebook --no-browser \
 
 # Some more commands options
 docker run -it -p 8888:8888 -h tfgpu --name tfgpu --rm tensorflow/tensorflow:latest-gpu-jupyter jupyter notebook --no-browser --ip=0.0.0.0 --allow-root
+```
 
-
+Some useful shell script for `docker run`:
+```
+shong@slave1:~/mybin$ ls
+old-runtfdocker.sh  runtfdocker.sh  shelltfdocker.sh
+shong@slave1:~/mybin$ cat old-runtfdocker.sh 
+#!/bin/bash
+docker run -it -p 8888:8888 -h tfgpu --name tfgpu -v ~/work:/mnt --gpus all  tensorflow/tensorflow:latest-gpu-jupyter
+shong@slave1:~/mybin$ cat runtfdocker.sh 
+#!/bin/bash
+docker run -it -p 8888:8888 -h tfgpu --name tfgpu -v ~/work:/mnt --gpus all  mytfgpu/jupyter:1.0
+shong@slave1:~/mybin$ cat shelltfdocker.sh 
+#!/bin/bash
+docker exec -it tfgpu bash
 ```
 
 ### 3. Useful Docker Commands 
