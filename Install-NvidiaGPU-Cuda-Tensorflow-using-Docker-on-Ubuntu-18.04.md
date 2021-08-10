@@ -169,7 +169,7 @@ docker exec -it tfgpu bash
 
 ### 3. Useful Docker Commands 
 
-* Committing the container `tfgpu` to an image `mytfgpu/jupyter:1.0` with the author `-a "shong"` and message `-m "mytfgpu"` 
+* Committing the container `tfgpu` to an image `mytfgpu/jupyter:1.0` with author `-a "shong"` and message `-m "mytfgpu"` 
 ```
 $ docker commit -a "shong" -m "mytfgpu" tfgpu mytfgpu/jupyter:1.0
 ```
