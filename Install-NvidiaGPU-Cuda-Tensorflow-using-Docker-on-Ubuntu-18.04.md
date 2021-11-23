@@ -166,8 +166,11 @@ shong@slave1:~/mybin$ cat shelltfdocker.sh
 #!/bin/bash
 docker exec -it tfgpu bash
 ```
-From my labtop (or, any terminal computer), make a forward from localhost:8888 to the Jupyter server in `slave1` as 
+From my laptop (or, any terminal computer), make a forward from localhost:8888 to the Jupyter server in `slave1` as 
+
 `alias portdocker='ssh -N -L 8888:localhost:8888 shong@slave1'`
+
+Then, from my laptop browser, go to `localhost:8888` for jupyternotebook. 
 
 ### 3. Useful Docker Commands 
 
