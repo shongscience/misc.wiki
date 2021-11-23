@@ -166,9 +166,8 @@ shong@slave1:~/mybin$ cat shelltfdocker.sh
 #!/bin/bash
 docker exec -it tfgpu bash
 ```
-After running `runtfdocker.sh`, open a firefox window on slave1 and type this address `localhost:8888` through `xwindows`. 
-
-I am looking for a way to directly access to slave1/tensorflowdocker through my terminal window browser, not through `xwindows`. 
+From my labtop (or, any terminal computer), make a forward from localhost:8888 to the Jupyter server in `slave1` as 
+`alias portdocker='ssh -N -L 8888:localhost:8888 shong@slave1'`
 
 ### 3. Useful Docker Commands 
 
