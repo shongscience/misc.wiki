@@ -187,3 +187,9 @@ tensorflow/tensorflow   latest-gpu-jupyter   346d69d2c7f8   2 months ago        
 hello-world             latest               d1165f221234   5 months ago         13.3kB
 nvidia/cuda             11.0-base            2ec708416bb8   11 months ago        122MB
 ```
+* Useful `alias`
+
+```
+alias cleancon='sudo docker container rm -f $(docker ps -aq)'
+alias sudodocker='sudo usermod -aG docker $USER'
+```
