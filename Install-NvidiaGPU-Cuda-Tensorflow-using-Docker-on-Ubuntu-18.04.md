@@ -1,4 +1,4 @@
-## 0. Cleaning up before the install 
+## 0. Cleaning up before the installation 
 
 ```
 sudo rm /etc/apt/sources.list.d/cuda*
