@@ -172,7 +172,75 @@ From my laptop (or, any terminal computer), make a port-forward from `localhost:
 
 Then, from my laptop browser, go to `localhost:8888` for jupyternotebook. 
 
-### 3. Useful Docker Commands 
+### 3. How to Use 
+
+a. Go to `docker` working directory
+
+```
+shong@slave1:~/work/docker$ pwd
+/home/shong/work/docker
+shong@slave1:~/work/docker$ ls
+cnn  dummy.txt  dummy2.txt  pointnet
+```
+b. Check the docker images and containers 
+
+```
+shong@slave1:~/work/docker$ docker images
+REPOSITORY              TAG                  IMAGE ID       CREATED       SIZE
+mytfgpu/jupyter         1.0                  3b29e8ba3e47   2 years ago   8.76GB
+tensorflow/tensorflow   latest-gpu-jupyter   346d69d2c7f8   2 years ago   5.91GB
+hello-world             latest               d1165f221234   2 years ago   13.3kB
+nvidia/cuda             11.0-base            2ec708416bb8   3 years ago   122MB
+shong@slave1:~/work/docker$ docker container ls
+CONTAINER ID   IMAGE                 COMMAND                  CREATED         STATUS         PORTS                                       NAMES
+4caca2ad34ee   mytfgpu/jupyter:1.0   "bash -c 'source /et…"   8 minutes ago   Up 8 minutes   0.0.0.0:8888->8888/tcp, :::8888->8888/tcp   tfgpu
+```
+If there are running containers, clean them if necessary. 
+
+c. Run the tensorflow docker 
+
+```
+shong@slave1:~/work/docker$ runtfdocker.sh 
+jupyter_http_over_ws extension initialized. Listening on /http_over_websocket
+[I 05:46:21.488 NotebookApp] Serving notebooks from local directory: /tf
+[I 05:46:21.488 NotebookApp] Jupyter Notebook 6.3.0 is running at:
+[I 05:46:21.488 NotebookApp] http://tfgpu:8888/
+[I 05:46:21.488 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+```
+
+d. Run the shell for the running docker image, if necessary
+```
+shong@slave1:~/work/docker$ shelltfdocker.sh 
+
+________                               _______________                
+___  __/__________________________________  ____/__  /________      __
+__  /  _  _ \_  __ \_  ___/  __ \_  ___/_  /_   __  /_  __ \_ | /| / /
+_  /   /  __/  / / /(__  )/ /_/ /  /   _  __/   _  / / /_/ /_ |/ |/ / 
+/_/    \___//_/ /_//____/ \____//_/    /_/      /_/  \____/____/|__/
+
+
+WARNING: You are running this container as root, which can cause new files in
+mounted volumes to be created as the root user on your host machine.
+
+To avoid this, run the container by specifying your user's userid:
+
+$ docker run -u $(id -u):$(id -g) args...
+
+root@tfgpu:/tf# 
+root@tfgpu:/tf# 
+root@tfgpu:/tf# pwd
+/tf
+root@tfgpu:/tf# 
+```
+
+e. Commit any changes to the running docker image, if any changes should be updated. 
+```
+shong@slave1:~/work/docker$ docker commit -a "shong" -m "mytfgpu" tfgpu mytfgpu/jupyter:1.0
+sha256:e20614697fe6c831bb53039f8b8f7f0711c370cfd96df828191b90aa3bd6b659
+```
+
+
+### 4. Useful Docker Commands 
 
 * Committing the container `tfgpu` to an image `mytfgpu/jupyter:1.0` with author `-a "shong"` and message `-m "mytfgpu"` 
 ```
