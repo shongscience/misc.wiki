@@ -182,6 +182,12 @@ shong@slave1:~/work/docker$ pwd
 shong@slave1:~/work/docker$ ls
 cnn  dummy.txt  dummy2.txt  pointnet
 ```
+Run this if you do not type `sudo docker`
+```
+shong@slave1:~/work/docker$ alias |grep sudodocker
+alias sudodocker='sudo usermod -aG docker $USER'
+```
+
 b. Check the docker images and containers 
 
 ```
