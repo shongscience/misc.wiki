@@ -13,4 +13,7 @@ Now I got two pythons, 3.9 and 3.11. What the .. ...
 
 ## [2] Try docker to avoid insanity of pythonian mac-related issues
 
-### Instrall `docker` first by following [this link](https://docs.docker.com/desktop/install/mac-install/)
+####[2.1] Instrall `docker` first by following [this link](https://docs.docker.com/desktop/install/mac-install/)
+
+
+
