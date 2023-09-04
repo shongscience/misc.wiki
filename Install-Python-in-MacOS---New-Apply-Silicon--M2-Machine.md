@@ -1,4 +1,4 @@
-# [1] Install python on M2 Mac 
+## [1] Install python on M2 Mac 
 
 Unlike the previous intel mack, this new M2 machines do not have python any. 
 
