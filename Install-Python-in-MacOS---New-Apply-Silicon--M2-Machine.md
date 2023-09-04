@@ -1,6 +1,6 @@
-## [1] Install python on M2 Mac 
-
 I followed [this weblog](https://www.codingforentrepreneurs.com/guides/install-python-on-macos/).
+
+## [1] Install python on M2 Mac 
 
 Unlike the previous intel mack, this new M2 machines do not have python any. 
 
