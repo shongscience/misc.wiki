@@ -44,4 +44,11 @@ Follow this,
 > [5] Restart and Check the driver, `nivida-smi` and `nvidia-smi -L` 
 
 
-#### Misc. 
+## 3. Install `docker` and `tensorflow-docker`
+
+I followed [this korean blog](https://eungbean.github.io/2018/11/09/Ubuntu-Installation2-3/) for this docker installation. 
+But, for `nvidia-docker`, do not follow this blog, since it is outdated. 
+
+### 3.1 Install `docker`
+
+Follow this, 
