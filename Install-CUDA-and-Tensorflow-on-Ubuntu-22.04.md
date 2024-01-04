@@ -35,8 +35,10 @@ Follow this,
 > [1] Download a driver package from [Nvidia Repository](https://developer.nvidia.com/cuda-downloads?target_os=Linux)\
 > [2] Make the downloaded package executable, \
 > `sudo chmod +x cuda_10.1.105_418.39_linux.run`  
+> `sudo mkdir /home/shong/Downloads/nvidia`
 > [3] Extract the package to a couple of pieces, \
-> `./cuda_10.1.105_418.39_linux.run --extract=/home/shong/Downloads` \
+> `./cuda_10.1.105_418.39_linux.run --extract=/home/shong/Downloads/nvidia` \
+> `cd ./nvidia`
 > [4] Install the driver first, `sudo ./NVIDIA-Linux-x86_64-418.39.run -–no-x-check` \
 > [5] Restart and Check the driver, `nivida-smi`
 
