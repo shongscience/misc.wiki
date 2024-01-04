@@ -25,10 +25,6 @@ sudo apt update
 
 ## 2. Install `nvidia-smi`
 
-"Software & Updates" > "Additional Drivers" > 
-
-The below seems obsolete.
-
 First, we need `nvidia-smi` by installing an nvidia-driver. 
 
 Follow this, 
