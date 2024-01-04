@@ -42,7 +42,7 @@ Follow this,
 
 ## 3. Install `docker` and `tensorflow-docker`
 
-I followed [this blog](https://www.server-world.info/en/note?os=Ubuntu_22.04&p=nvidia&f=2) for this docker installation. 
+I followed [this korean blog](https://better-tomorrow.tistory.com/entry/%EB%8F%84%EC%BB%A4-%EC%84%A4%EC%B9%98-%EB%B0%8F-Tensorflow-gpu-%EC%84%B8%ED%8C%85) for this docker installation. 
 
 ### 3.1 Install `docker`
 
