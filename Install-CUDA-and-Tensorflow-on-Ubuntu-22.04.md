@@ -41,8 +41,7 @@ Follow this,
 > `cd ./nvidia`\
 > [4] Install the driver first, `sudo ./NVIDIA-Linux-x86_64-418.39.run -–no-x-check` \
 > if you are using Nouveau, the nvidia-installer will disable it for you in the installation menu \
-> [5] Restart and Check the driver, `nivida-smi`
-
+> [5] Restart and Check the driver, `nivida-smi` and `nvidia-smi -L` 
 
 
 #### Misc. 
