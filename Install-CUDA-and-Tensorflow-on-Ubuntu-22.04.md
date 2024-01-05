@@ -108,4 +108,6 @@ shong@spark10:~/mybin$ cat shelltfdocker.sh
 docker exec -it tfgpu bash
 ```
 
-`mytfgpu/jupyter:1.0` is a new committed version of `tensorflow/tensorflow:latest-gpu-jupyter` with adding more python packages, such as `astropy,healpy,emcee,tqdm` etc
+`mytfgpu/jupyter:1.0` is a new committed version of `tensorflow/tensorflow:latest-gpu-jupyter` with 
+
+> * adding more python packages, such as `astropy,healpy,emcee,tqdm` etc
