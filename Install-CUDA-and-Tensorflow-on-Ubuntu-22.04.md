@@ -91,3 +91,19 @@ tensorflow/tensorflow   latest-gpu-jupyter        a2cf87758fef   4 weeks ago    
 nvidia/cuda             12.3.1-base-ubuntu22.04   bcdbb14063fa   4 weeks ago    243MB
 hello-world             latest                    d2c94e258dcb   8 months ago   13.3kB
 ```
+
+#### Useful shell command for runing docker 
+
+```
+shong@slave1:~/mybin$ ls
+old-runtfdocker.sh  runtfdocker.sh  shelltfdocker.sh
+shong@slave1:~/mybin$ cat old-runtfdocker.sh 
+#!/bin/bash
+docker run -it -p 8888:8888 -h tfgpu --name tfgpu -v ~/work:/mnt --gpus all  tensorflow/tensorflow:latest-gpu-jupyter
+shong@slave1:~/mybin$ cat runtfdocker.sh 
+#!/bin/bash
+docker run -it -p 8888:8888 -h tfgpu --name tfgpu -v ~/work:/mnt --gpus all  mytfgpu/jupyter:1.0
+shong@slave1:~/mybin$ cat shelltfdocker.sh 
+#!/bin/bash
+docker exec -it tfgpu bash
+```
