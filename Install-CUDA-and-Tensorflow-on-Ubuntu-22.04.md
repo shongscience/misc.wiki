@@ -71,6 +71,10 @@ sudo apt-get update && sudo apt-get install -y nvidia-container-toolkit
 sudo systemctl restart docker
 ```
 
-For a quick test of docker installation, `docker run hello-world` 
+For a quick test of docker installation, 
+`docker run hello-world` 
+
+Since `nvidia/cuda:latest` is obsolete now, pull a [specific image](https://hub.docker.com/r/nvidia/cuda) as below 
+`docker pull nvidia/cuda:12.3.1-base-ubuntu22.04` 
 
 ### 3.2 Pull tensorflow docker 
