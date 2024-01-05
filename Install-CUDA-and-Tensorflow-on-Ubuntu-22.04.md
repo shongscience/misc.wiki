@@ -95,15 +95,17 @@ hello-world             latest                    d2c94e258dcb   8 months ago   
 #### Useful shell command for runing docker 
 
 ```
-shong@slave1:~/mybin$ ls
-old-runtfdocker.sh  runtfdocker.sh  shelltfdocker.sh
-shong@slave1:~/mybin$ cat old-runtfdocker.sh 
+shong@spark10:~/mybin$ ls
+original-runtfdocker.sh  runtfdocker.sh  shelltfdocker.sh
+shong@slave1:~/mybin$ cat original-runtfdocker.sh 
 #!/bin/bash
 docker run -it -p 8888:8888 -h tfgpu --name tfgpu -v ~/work:/mnt --gpus all  tensorflow/tensorflow:latest-gpu-jupyter
-shong@slave1:~/mybin$ cat runtfdocker.sh 
+shong@spark10:~/mybin$ cat runtfdocker.sh 
 #!/bin/bash
 docker run -it -p 8888:8888 -h tfgpu --name tfgpu -v ~/work:/mnt --gpus all  mytfgpu/jupyter:1.0
-shong@slave1:~/mybin$ cat shelltfdocker.sh 
+shong@spark10:~/mybin$ cat shelltfdocker.sh 
 #!/bin/bash
 docker exec -it tfgpu bash
 ```
+
+`mytfgpu/jupyter:1.0` is a new committed version of `tensorflow/tensorflow:latest-gpu-jupyter` with adding more python packages, such as `astropy,healpy,emcee,tqdm` etc
