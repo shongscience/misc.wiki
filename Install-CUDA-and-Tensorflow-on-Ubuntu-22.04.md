@@ -83,7 +83,7 @@ sudo systemctl restart docker
 docker pull tensorflow/tensorflow:latest-gpu-jupyter
 ```
 
-Display what I have got, 
+* show what I have got, 
 ```
 shong@spark10:~/work$ docker images
 REPOSITORY              TAG                       IMAGE ID       CREATED        SIZE
