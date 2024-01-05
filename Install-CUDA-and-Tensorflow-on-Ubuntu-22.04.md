@@ -47,3 +47,26 @@ I followed [this korean blog](https://better-tomorrow.tistory.com/entry/%EB%8F%8
 ### 3.1 Install `docker`
 
 Follow this, 
+
+
+```
+#from https://gist.github.com/nathzi1505/d2aab27ff93a3a9d82dada1336c45041
+
+sudo apt-get update
+sudo apt-get remove docker docker-engine docker.io
+sudo apt install docker.io
+sudo systemctl start docker
+sudo systemctl enable docker
+docker --version
+
+sudo usermod -a -G docker $USER
+newgrp docker
+
+sudo apt install curl
+distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
+curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add -
+curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | sudo tee /etc/apt/sources.list.d/nvidia-docker.list
+
+sudo apt-get update && sudo apt-get install -y nvidia-container-toolkit
+sudo systemctl restart docker
+```
