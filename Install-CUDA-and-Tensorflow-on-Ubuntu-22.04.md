@@ -78,3 +78,7 @@ sudo systemctl restart docker
 `docker pull nvidia/cuda:12.3.1-base-ubuntu22.04` 
 
 ### 3.2 Pull tensorflow docker 
+
+```
+docker pull tensorflow/tensorflow:latest-gpu-jupyter
+```
