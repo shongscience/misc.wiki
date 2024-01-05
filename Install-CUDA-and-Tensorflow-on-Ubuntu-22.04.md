@@ -77,7 +77,7 @@ sudo systemctl restart docker
 * Since `nvidia/cuda:latest` is obsolete now, pull a [specific image](https://hub.docker.com/r/nvidia/cuda) as below <br /> 
 `docker pull nvidia/cuda:12.3.1-base-ubuntu22.04` 
 
-### 3.2 Pull tensorflow docker 
+### 3.2 Pull `tensorflow` docker image
 
 ```
 docker pull tensorflow/tensorflow:latest-gpu-jupyter
