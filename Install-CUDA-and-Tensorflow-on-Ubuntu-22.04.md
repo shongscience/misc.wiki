@@ -110,4 +110,11 @@ docker exec -it tfgpu bash
 
 `mytfgpu/jupyter:1.0` is a new committed version of `tensorflow/tensorflow:latest-gpu-jupyter` with 
 
-> * adding more python packages, such as `astropy,healpy,emcee,tqdm` etc
+> * adding more python packages, such as `astropy,healpy,emcee,tqdm` etc <br />
+> * `$ jupyter notebook password` for password access, not token access 
+
+### What I have to do 
+
+docker shell, docker jupyter-tf image run, and test gpu.. 
+
+Currently tf 2.15 is not compatible with cuda 12.3 .. too recent cuda version.. 
