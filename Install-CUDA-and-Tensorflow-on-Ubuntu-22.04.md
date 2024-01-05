@@ -82,3 +82,12 @@ sudo systemctl restart docker
 ```
 docker pull tensorflow/tensorflow:latest-gpu-jupyter
 ```
+
+Display what I have got, 
+```
+shong@spark10:~/work$ docker images
+REPOSITORY              TAG                       IMAGE ID       CREATED        SIZE
+tensorflow/tensorflow   latest-gpu-jupyter        a2cf87758fef   4 weeks ago    7.32GB
+nvidia/cuda             12.3.1-base-ubuntu22.04   bcdbb14063fa   4 weeks ago    243MB
+hello-world             latest                    d2c94e258dcb   8 months ago   13.3kB
+```
