@@ -113,11 +113,16 @@ docker exec -it tfgpu bash
 > * adding more python packages, such as `astropy,healpy,emcee,tqdm` etc <br />
 > * `$ jupyter notebook password` for password access, not token access 
 
-### What I have to do 
+### 3.3 Commit to a customized `mytfgpu/jupyter:1.0` 
 
 Currently `tf 2.15` is not compatible with `cuda 12.3.1`.  
 
 ```
 docker pull tensorflow/tensorflow:nightly-gpu-jupyter
 ```
+
+Then, install useful python package such as `healpy`, `astropy`, `emcee`, `scikit-learn`,`tensorflow-addons`, and etc. 
+
+
+
 
