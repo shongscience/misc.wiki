@@ -115,6 +115,9 @@ docker exec -it tfgpu bash
 
 ### What I have to do 
 
-docker shell, docker jupyter-tf image run, and test gpu.. 
+Currently tf 2.15 is not compatible with cuda 12.3.1.  
 
-Currently tf 2.15 is not compatible with cuda 12.3 .. too recent cuda version.. 
+```
+docker pull tensorflow/tensorflow:nightly-gpu-jupyter
+```
+
