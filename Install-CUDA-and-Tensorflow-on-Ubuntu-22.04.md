@@ -132,6 +132,20 @@ Verify password:
 [JupyterPasswordApp] Wrote hashed password to /root/.jupyter/jupyter_server_config.json
 ```
 
+Finally, commit my new customized `tfgpu` as, 
+
+```
+shong@spark10:~/work$ docker commit -a "shong" -m "mytfgpu" tfgpu mytfgpu/jupyter:1.0
+sha256:5dc18d366214a5cc96424c20edb5556161a6357b8143d64f39a900b12c80c33f
+shong@spark10:~/work$ docker images
+REPOSITORY              TAG                       IMAGE ID       CREATED         SIZE
+mytfgpu/jupyter         1.0                       5dc18d366214   7 seconds ago   8.06GB
+tensorflow/tensorflow   nightly-gpu-jupyter       29e422020f02   17 hours ago    7.53GB
+tensorflow/tensorflow   latest-gpu-jupyter        a2cf87758fef   4 weeks ago     7.32GB
+nvidia/cuda             12.3.1-base-ubuntu22.04   bcdbb14063fa   4 weeks ago     243MB
+hello-world             latest                    d2c94e258dcb   8 months ago    13.3kB
+``` 
+
 
 
 
