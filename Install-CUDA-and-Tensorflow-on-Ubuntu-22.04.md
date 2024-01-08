@@ -121,7 +121,16 @@ Currently `tf 2.15` is not compatible with `cuda 12.3.1`; hence, trying a `night
 docker pull tensorflow/tensorflow:nightly-gpu-jupyter
 ```
 
-Then, install useful python package such as `healpy`, `astropy`, `emcee`, `scikit-learn`,`tensorflow-addons`, and etc. 
+Then, 
+* install useful python package such as `healpy`, `astropy`, `emcee`, `scikit-learn`,`tensorflow-addons`, and etc. 
+* set a password for jupyter notebook 
+
+```
+root@tfgpu:/tf# jupyter notebook password
+Enter password: 
+Verify password: 
+[JupyterPasswordApp] Wrote hashed password to /root/.jupyter/jupyter_server_config.json
+```
 
 
 
