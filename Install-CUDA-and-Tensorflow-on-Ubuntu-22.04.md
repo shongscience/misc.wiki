@@ -115,7 +115,7 @@ docker exec -it tfgpu bash
 
 ### 3.3 Commit to a customized `mytfgpu/jupyter:1.0` 
 
-Currently `tf 2.15` is not compatible with `cuda 12.3.1`.  
+Currently `tf 2.15` is not compatible with `cuda 12.3.1`; hence, trying a `nightly` version. 
 
 ```
 docker pull tensorflow/tensorflow:nightly-gpu-jupyter
