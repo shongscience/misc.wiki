@@ -158,5 +158,5 @@ On spark00,
 On my laptop,
 `ssh -N -L 8888:localhost:8888 shong@spark00 -p <accessport>`
 
-Then, on my laptop web browser, try *http://localhost:8888*
+Then, on my laptop web browser, try `http://localhost:8888`
 
