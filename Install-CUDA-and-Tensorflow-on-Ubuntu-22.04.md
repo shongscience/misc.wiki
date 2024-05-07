@@ -146,6 +146,16 @@ nvidia/cuda             12.3.1-base-ubuntu22.04   bcdbb14063fa   4 weeks ago    
 hello-world             latest                    d2c94e258dcb   8 months ago    13.3kB
 ``` 
 
+### 3.4 Multiple Port-Forwardings
 
+Jupyter Server runs on `spark10`. 
 
+I need to access to the jupyter server via `spark00`; hence, mylaptop -> spark00 -> spark10. 
+
+On spark00, 
+`ssh -N -L 8888:localhost:8888 shong@spark10`
+On my laptop,
+`ssh -N -L 8888:localhost:8888 shong@spark00 -p <accessport>`
+
+Then, on my laptop web browser, try http://localhost:8888
 
