@@ -154,8 +154,9 @@ I need to access to the jupyter server via `spark00`; hence, mylaptop -> spark00
 
 On spark00, 
 `ssh -N -L 8888:localhost:8888 shong@spark10`
+
 On my laptop,
 `ssh -N -L 8888:localhost:8888 shong@spark00 -p <accessport>`
 
-Then, on my laptop web browser, try http://localhost:8888
+Then, on my laptop web browser, try *http://localhost:8888*
 
