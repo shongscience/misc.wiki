@@ -47,7 +47,7 @@ docker run --gpus all -it -p 8888:8888 \
 This is not working now.. 
 
 #### You should follow the below:
-- run the below: 
+- run like this without `-e` environment options: 
 ```
 bash$ cat myptdocker.sh 
 #!/bin/bash
