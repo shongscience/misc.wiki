@@ -21,7 +21,7 @@ docker exec -it ptgpu bash
 
 ### [3] commit changes 
 
-- -set jupyter lab password- 
+- --set jupyter lab password-- 
 ```
 bash$ jupyter lab password
 ```
