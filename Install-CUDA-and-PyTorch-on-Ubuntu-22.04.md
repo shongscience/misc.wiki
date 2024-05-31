@@ -45,6 +45,7 @@ docker run --gpus all -it -p 8888:8888 \
 ```
 This is not working now.. 
 
+#### You should follow the below:
 - run the below: 
 ```
 bash$ cat myptdocker.sh 
