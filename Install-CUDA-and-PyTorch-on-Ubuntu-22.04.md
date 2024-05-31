@@ -2,6 +2,8 @@
 
 ### [1] trying a docker image 
 
-[https://hub.docker.com/r/fabricsoul/pytorch-jupyter-cuda](https://hub.docker.com/r/fabricsoul/pytorch-jupyter-cuda)
+- No official docker yet for CUDA 12.3 
+- User-made docker is here: [https://hub.docker.com/r/fabricsoul/pytorch-jupyter-cuda](https://hub.docker.com/r/fabricsoul/pytorch-jupyter-cuda)
+
 
 
