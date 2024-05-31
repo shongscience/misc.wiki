@@ -36,6 +36,50 @@ bash$ docker commit -a "shong" -m "myptgpu" ptgpu myptgpu/cuda-jupyterlab:1.0
 Jupyter Server 2.0 uses different **token** and **password** system. 
 
 So you should not pass the token or password like this:
+```
+docker run --gpus all -it -p 8888:8888 \
+  -v /path/to/your/app:/app \
+  -e JUPYTER_TOKEN=your_token \
+  -e JUPYTER_PASSWORD=your_password \
+  my_cuda_jupyter_image
+```
+This is not working now.. 
+
+- run the below: 
+```
+bash$ cat myptdocker.sh 
+#!/bin/bash
+docker run -it -p 8888:8888 -h ptgpu --name ptgpu \
+       	-v /home/shong/work/dockerworkdir:/app --gpus all myptgpu/cuda-jupyterlab:1.0
+```
+- then, open container shell: 
+```
+bash$ cat shellptdocker.sh 
+#!/bin/bash
+docker exec -it ptgpu bash
+```
+- find and open `jupyter_server_conf.json` 
+```
+root@ptgpu:~/.jupyter# ls
+jupyter_server_config.json
+
+root@ptgpu:~/.jupyter# cat jupyter_server_config.json 
+{
+  "PasswordIdentityProvider": {
+    "hashed_password": "sha1:randomcrazynumber"
+  }
+}
+
+```
+
+- to get the hashed password: 
+```
+from notebook.auth import passwd
+hashed_password = passwd("anypwyouwant")
+print(hashed_password)
+```
+
+
 
 
 
