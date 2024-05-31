@@ -31,4 +31,9 @@ bash$ jupyter lab password
 bash$ docker commit -a "shong" -m "myptgpu" ptgpu myptgpu/cuda-jupyterlab:1.0
 ```
 
+### [4] Special Issue: Jupyter Lab Password Auth 
+
+Jupyter Server 2.0 uses different **token** and **password** system. 
+
+
 
