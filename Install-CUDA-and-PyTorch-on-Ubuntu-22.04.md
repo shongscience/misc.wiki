@@ -22,8 +22,13 @@ docker exec -it ptgpu bash
 ### [3] commit changes 
 
 - set jupyter lab password 
+```
+bash$ jupyter lab password
+```
 - install some pip packages 
 - then, commit the image for saving the updates 
-
+```
+bash$ docker commit -a "shong" -m "myptgpu" ptgpu myptgpu/cuda-jupyterlab:1.0
+```
 
 
