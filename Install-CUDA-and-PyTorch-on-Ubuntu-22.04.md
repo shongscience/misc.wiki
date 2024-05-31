@@ -35,5 +35,8 @@ bash$ docker commit -a "shong" -m "myptgpu" ptgpu myptgpu/cuda-jupyterlab:1.0
 
 Jupyter Server 2.0 uses different **token** and **password** system. 
 
+So you should not pass the token or password like this:
+
+
 
 
