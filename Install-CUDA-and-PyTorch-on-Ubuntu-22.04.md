@@ -5,5 +5,25 @@
 - No official docker yet for CUDA 12.3 
 - User-made docker is here: [https://hub.docker.com/r/fabricsoul/pytorch-jupyter-cuda](https://hub.docker.com/r/fabricsoul/pytorch-jupyter-cuda)
 
+### [2] Some shell commands
+```
+bash_prompt$ cat latest-ptdocker.sh 
+#!/bin/bash
+docker run -it -p 8888:8888 -h ptgpu --name ptgpu -v /home/shong/work/dockerworkdir:/app --gpus all fabricsoul/pytorch-jupyter-cuda:latest 
+```
+
+```
+bash_prompt$ cat shellptdocker.sh 
+#!/bin/bash
+docker exec -it ptgpu bash
+```
+
+
+### [3] commit changes 
+
+- set jupyter lab password 
+- install some pip packages 
+- then, commit the image for saving the updates 
+
 
 
