@@ -21,10 +21,11 @@ docker exec -it ptgpu bash
 
 ### [3] commit changes 
 
-- --set jupyter lab password-- 
+- set jupyter lab password
 ```
 bash$ jupyter lab password
 ```
+or, use editing `jupyter_server_conf.json` as explain the [4] section. 
 - install some pip packages 
 - then, commit the image for saving the updates 
 ```
