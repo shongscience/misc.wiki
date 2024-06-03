@@ -26,7 +26,10 @@ docker exec -it ptgpu bash
 bash$ jupyter lab password
 ```
 or, use editing `jupyter_server_conf.json` as explain the [4] section. 
-- install some pip packages : `pip install numpy scipy pandas astropy healpy pyarrow scikit-learn`
+- install some pip packages : 
+```
+pip install numpy scipy pandas astropy healpy pyarrow scikit-learn
+```
 
 - then, commit the image for saving the updates 
 ```
