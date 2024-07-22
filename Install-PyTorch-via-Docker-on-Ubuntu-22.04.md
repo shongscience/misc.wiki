@@ -36,6 +36,9 @@ pip install numpy scipy pandas astropy healpy pyarrow scikit-learn
 bash$ docker commit -a "shong" -m "myptgpu" ptgpu myptgpu/cuda-jupyterlab:1.0
 ```
 
+- Some basic docker commands
+
+
 ### [4] Special Issue: Jupyter Lab Password Auth 
 
 Jupyter Server 2.0 uses different **token** and **password** system. 
