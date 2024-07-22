@@ -85,6 +85,11 @@ hashed_password = passwd("anypwyouwant")
 print(hashed_password)
 ```
 
+### [5] myptgpu/cuda-jupyterlab 1.5 
+
+Now, I need to install `xgboost` (or `lightgbm`) for comparing them with TabNet. 
+
+This will be a new docker image version 1.5
 
 
 
