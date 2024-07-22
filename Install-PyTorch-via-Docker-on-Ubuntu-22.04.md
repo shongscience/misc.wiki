@@ -37,6 +37,11 @@ bash$ docker commit -a "shong" -m "myptgpu" ptgpu myptgpu/cuda-jupyterlab:1.0
 ```
 
 - Some basic docker commands
+```
+$ docker images 
+$ docker container ls
+$ sudo docker rm $(docker ps -a -q)
+```
 
 
 ### [4] Special Issue: Jupyter Lab Password Auth 
