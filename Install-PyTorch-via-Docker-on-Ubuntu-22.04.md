@@ -95,11 +95,19 @@ print(hashed_password)
 
 ### [5] Adding `xgboost` and `lightgbm` to myptgpu/cuda-jupyterlab 1.5 
 
-Now, I need to install `xgboost` (or `lightgbm`) for comparing them with TabNet. 
+Now, I need to install `xgboost`  for comparing them with TabNet. 
+This will be a new docker image version 1.5 
 
-This will be a new docker image version 1.5
+```
+shong@spark10:~/work$ docker commit -a "shong" -m "myptgpu" ptgpu myptgpu/cuda-jupyterlab:1.5
+sha256:d537656651ac148505ebfb1b56ebee2fe65ec96f4980f695e4736538055af790
+shong@spark10:~/work$ docker images
+REPOSITORY                TAG                       IMAGE ID       CREATED         SIZE
+myptgpu/cuda-jupyterlab   1.5                       d537656651ac   9 seconds ago   12.7GB
+myptgpu/cuda-jupyterlab   1.0                       c24bc8d3e10a   2 days ago      12.3GB
+tensorflow/tensorflow     latest-gpu-jupyter        24ed47f2df9c   4 months ago    7.69GB
+nvidia/cuda               12.3.1-base-ubuntu22.04   bcdbb14063fa   7 months ago    243MB
+hello-world               latest                    d2c94e258dcb   14 months ago   13.3kB
+```
 
-
-
-
-
+This new 1.5 version also has all dependent packages for `IGNNet`!
