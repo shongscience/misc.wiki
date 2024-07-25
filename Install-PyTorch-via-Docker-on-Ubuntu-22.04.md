@@ -111,3 +111,5 @@ hello-world               latest                    d2c94e258dcb   14 months ago
 ```
 
 - This new 1.5 version also has all dependent packages for `IGNNet`!
+
+- Working on `NODE` implementation too. This will be version 2.0
