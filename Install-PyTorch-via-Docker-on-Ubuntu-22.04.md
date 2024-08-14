@@ -238,3 +238,8 @@ myptgpu-cuda-jupyterlab-2.0.tar
 ```
 shong@spark10:~/work/images-docker$ scp ./myptgpu-cuda-jupyterlab-2.0.tar shong@slave1:/home/shong/work/images-docker
 ```
+
+- load the docker image at `slave1` 
+```
+docker load -i /path/to/destination/cuda-jupyterlab_2.0.tar
+```
