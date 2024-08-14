@@ -113,3 +113,27 @@ hello-world               latest                    d2c94e258dcb   14 months ago
 - This new 1.5 version also has all dependent packages for `IGNNet`!
 
 - Working on `NODE` implementation too. This will be version 2.0
+
+
+### [6] transfer a docker image from `spark10` to `slave1` 
+
+- save the docker image to a local file at `spark10`
+
+```
+shong@spark10:~/work/images-docker$ docker images
+REPOSITORY                TAG                       IMAGE ID       CREATED         SIZE
+myptgpu/cuda-jupyterlab   2.0                       8e55e5fb708b   11 days ago     12.7GB
+myptgpu/cuda-jupyterlab   1.5                       d537656651ac   2 weeks ago     12.7GB
+myptgpu/cuda-jupyterlab   1.0                       c24bc8d3e10a   3 weeks ago     12.3GB
+tensorflow/tensorflow     latest-gpu-jupyter        24ed47f2df9c   5 months ago    7.69GB
+nvidia/cuda               12.3.1-base-ubuntu22.04   bcdbb14063fa   8 months ago    243MB
+hello-world               latest                    d2c94e258dcb   15 months ago   13.3kB
+shong@spark10:~/work/images-docker$ docker save -o myptgpu-cuda-jupyterlab-2.0.tar myptgpu/cuda-jupyterlab:2.0
+shong@spark10:~/work/images-docker$ ls
+myptgpu-cuda-jupyterlab-2.0.tar
+```
+- copy and load the docker image at `slave1`
+
+```
+shong@spark10:~/work/images-docker$ scp ./myptgpu-cuda-jupyterlab-2.0.tar shong@slave1:/home/shong/work/images-docker
+```
