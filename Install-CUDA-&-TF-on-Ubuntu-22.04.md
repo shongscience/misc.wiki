@@ -81,12 +81,6 @@ ff02::2 ip6-allrouters
 export TERM=xterm-color
 ```
 
-* Before installing `filezilla`, install `openssh-server` first due to some dependency issue, 
-```
-sudo apt install filezilla
-```
-
-
 ## 2. Install `nvidia-smi`
 
 First, we need `nvidia-smi` by installing an nvidia-driver. 
