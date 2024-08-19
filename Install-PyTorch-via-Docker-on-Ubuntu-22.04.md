@@ -148,7 +148,7 @@ sudo systemctl restart docker
 ```
 bash_prompt$ cat latest-ptdocker.sh 
 #!/bin/bash
-docker run -it -p 8888:8888 -h ptgpu --name ptgpu -v /home/shong/work/dockerworkdir:/app --gpus all fabricsoul/pytorch-jupyter-cuda:latest 
+docker run -it -p 8888:8888 -h ptgpu --name ptgpu -v /home/shong/work/dockerworkdir/pytorch:/app --gpus all myptgpu/cuda-jupyterlab:2.0 
 ```
 
 ```
