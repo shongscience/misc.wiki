@@ -100,11 +100,9 @@ Follow this,
 > [5] Restart and Check the driver, `nivida-smi` and `nvidia-smi -L` 
 
 
-## 3. Install `docker` and `tensorflow-docker`
-
-I followed [this korean blog](https://better-tomorrow.tistory.com/entry/%EB%8F%84%EC%BB%A4-%EC%84%A4%EC%B9%98-%EB%B0%8F-Tensorflow-gpu-%EC%84%B8%ED%8C%85) for this docker installation. 
-
 #### [0-3] Install `docker`
+
+I consulted [this korean blog](https://better-tomorrow.tistory.com/entry/%EB%8F%84%EC%BB%A4-%EC%84%A4%EC%B9%98-%EB%B0%8F-Tensorflow-gpu-%EC%84%B8%ED%8C%85) for this docker installation. 
 
 Follow this, 
 
