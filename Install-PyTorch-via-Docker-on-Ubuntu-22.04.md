@@ -14,7 +14,7 @@ sudo apt install build-essential
 
 Check the gcc version, `gcc --version` 
 
-#### 1. Cleaning up before the installation 
+#### [0-1]. Cleaning up before the installation 
 
 ```
 sudo rm /etc/apt/sources.list.d/cuda*
@@ -83,7 +83,7 @@ ff02::2 ip6-allrouters
 export TERM=xterm-color
 ```
 
-#### 2. Install `nvidia-smi`
+#### [0-2]. Install `nvidia-smi`
 
 First, we need `nvidia-smi` by installing an nvidia-driver. 
 
@@ -100,13 +100,51 @@ Follow this,
 > [5] Restart and Check the driver, `nivida-smi` and `nvidia-smi -L` 
 
 
+## 3. Install `docker` and `tensorflow-docker`
 
-### [1] trying a docker image 
+I followed [this korean blog](https://better-tomorrow.tistory.com/entry/%EB%8F%84%EC%BB%A4-%EC%84%A4%EC%B9%98-%EB%B0%8F-Tensorflow-gpu-%EC%84%B8%ED%8C%85) for this docker installation. 
+
+#### [0-3] Install `docker`
+
+Follow this, 
+
+
+```
+#from https://gist.github.com/nathzi1505/d2aab27ff93a3a9d82dada1336c45041
+
+sudo apt-get update
+sudo apt-get remove docker docker-engine docker.io
+sudo apt install docker.io
+sudo systemctl start docker
+sudo systemctl enable docker
+docker --version
+
+sudo usermod -a -G docker $USER
+newgrp docker
+
+sudo apt install curl
+distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
+curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add -
+curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | sudo tee /etc/apt/sources.list.d/nvidia-docker.list
+
+sudo apt-get update && sudo apt-get install -y nvidia-container-toolkit
+sudo systemctl restart docker
+```
+
+* For a quick test of docker installation, <br />
+`docker run hello-world` 
+
+* Since `nvidia/cuda:latest` is obsolete now, pull a [specific image](https://hub.docker.com/r/nvidia/cuda) as below <br /> 
+`docker pull nvidia/cuda:12.3.1-base-ubuntu22.04` 
+
+
+
+## [1] trying a docker image 
 
 - No official docker yet for CUDA 12.3 
 - User-made docker is here: [https://hub.docker.com/r/fabricsoul/pytorch-jupyter-cuda](https://hub.docker.com/r/fabricsoul/pytorch-jupyter-cuda)
 
-### [2] Some shell commands
+## [2] Some shell commands
 ```
 bash_prompt$ cat latest-ptdocker.sh 
 #!/bin/bash
@@ -120,7 +158,7 @@ docker exec -it ptgpu bash
 ```
 
 
-### [3] commit changes 
+## [3] commit changes 
 
 - set jupyter lab password
 ```
@@ -145,7 +183,7 @@ $ sudo docker rm $(docker ps -a -q)
 ```
 
 
-### [4] Special Issue: Jupyter Lab Password Auth 
+## [4] Special Issue: Jupyter Lab Password Auth 
 
 Jupyter Server 2.0 uses different **token** and **password** system. 
 
