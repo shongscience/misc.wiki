@@ -129,6 +129,8 @@ sudo apt-get update && sudo apt-get install -y nvidia-container-toolkit
 sudo systemctl restart docker
 ```
 
+* to see the group users `getent group docker`
+
 * For a quick test of docker installation, <br />
 `docker run hello-world` 
 
