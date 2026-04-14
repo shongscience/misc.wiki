@@ -10,7 +10,7 @@
 | 원격 서버 | `shong@210.219.33.32 -p 7774` |
 | Docker 이미지 | `myptgpu/cuda-jupyterlab-claude:1.0` |
 | Docker 컨테이너 | `ptgpu-claude` |
-| 포트 구조 | 도커 8888 → 서버 7777 → 로컬 7777 (SSH 터널) |
+| 포트 구조 | 도커 8888 → 서버 8888 → 로컬 8888 (SSH 터널) |
 
 ---
 
@@ -79,7 +79,7 @@ docker commit ptgpu myptgpu/cuda-jupyterlab-claude:1.0
 docker run -d \
   --name ptgpu-claude \
   --gpus all \
-  -p 7777:8888 \
+  -p 8888:8888 \
   -e JUPYTER_TOKEN=claudetoken123 \
   myptgpu/cuda-jupyterlab-claude:1.0
 
@@ -97,7 +97,7 @@ docker commit ptgpu-claude myptgpu/cuda-jupyterlab-claude:1.0
 docker run -d \
   --name ptgpu-claude \
   --gpus all \
-  -p 7777:8888 \
+  -p 8888:8888 \
   -e JUPYTER_TOKEN=claudetoken123 \
   myptgpu/cuda-jupyterlab-claude:1.0
 ```
@@ -112,16 +112,16 @@ chmod +x ~/mybin/ptclaudedocker.sh
 
 ```bash
 # 포그라운드 실행 (터미널 하나 차지)
-ssh -N -L 7777:localhost:7777 shong@210.219.33.32 -p 7774
+ssh -N -L 8888:localhost:8888 shong@210.219.33.32 -p 7774
 
 # 또는 백그라운드 실행
-ssh -fN -L 7777:localhost:7777 shong@210.219.33.32 -p 7774
+ssh -fN -L 8888:localhost:8888 shong@210.219.33.32 -p 7774
 ```
 
 터널 확인:
 
 ```bash
-curl -s http://localhost:7777/api/status
+curl -s http://localhost:8888/api/status
 # {"connections": 0, "kernels": 0, ...} 가 나오면 정상
 ```
 
@@ -143,7 +143,7 @@ open -a TextEdit ~/Library/Application\ Support/Claude/claude_desktop_config.jso
     "jupyter": {
       "command": "/Users/shongscience/.venvs/jupyter-mcp/bin/jupyter-mcp-server",
       "args": [
-        "--jupyter-url", "http://localhost:7777",
+        "--jupyter-url", "http://localhost:8888",
         "--jupyter-token", "claudetoken123",
         "--document-id", "test.ipynb"
       ]
@@ -178,16 +178,16 @@ ptclaudedocker.sh
 
 **2. 맥미니에서 SSH 터널 실행 확인**
 ```bash
-ps aux | grep "ssh.*7777"
+ps aux | grep "ssh.*8888"
 # 없으면:
-ssh -fN -L 7777:localhost:7777 shong@210.219.33.32 -p 7774
+ssh -fN -L 8888:localhost:8888 shong@210.219.33.32 -p 7774
 ```
 
 **3. Claude Desktop → 커넥터 아이콘 → jupyter 파란불 확인**
 
 **4. 브라우저에서 작업할 노트북 열어두기**
 ```
-http://localhost:7777
+http://localhost:8888
 token: claudetoken123
 ```
 
@@ -197,7 +197,7 @@ token: claudetoken123
 
 | 증상 | 원인 | 해결 |
 |------|------|------|
-| `Connection error to localhost:7777` | SSH 터널 미실행 | `ssh -fN -L 7777:localhost:7777 ...` 실행 |
+| `Connection error to localhost:8888` | SSH 터널 미실행 | `ssh -fN -L 8888:localhost:8888 ...` 실행 |
 | `Forbidden` | Jupyter 토큰 불일치 | 도커 실행 시 토큰 하드코딩 확인 |
 | `quote_from_bytes() expected bytes` | `jupyter-collaboration` 미설치 | `docker exec ... pip install jupyter-collaboration` 후 commit |
 | `not found in jupyter server` | 노트북 파일 없음 | JupyterLab에서 노트북 새로 생성 |
