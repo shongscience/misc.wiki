@@ -1,6 +1,6 @@
 # Claude Desktop + Jupyter MCP Server 연동 가이드
 
-> 이 가이드는 실제 삽질을 통해 완성된 문서입니다. 순서대로 따라하면 됩니다.
+> 이 가이드는 실제 우여곡절을 통해 완성된 문서입니다. 순서대로 따라하면 됩니다.
 
 ## 환경
 
@@ -16,7 +16,7 @@
 
 ## 1. 맥미니 로컬 환경 세팅
 
-### Python 버전 정리 (삽질 주의!)
+### Python 버전 정리 (우여곡절 주의!)
 
 Homebrew로 Python을 관리하면 여러 버전이 충돌할 수 있습니다.  
 **Python 3.11 하나만 깔끔하게 쓰는 걸 권장합니다.**
@@ -36,9 +36,9 @@ python3.11 --version
 # Python 3.11.15
 ```
 
-> ⚠️ **pipx 삽질 주의**: `brew install pipx`를 하면 Homebrew가 자동으로 `python@3.14`를 dependency로 끌고 옵니다. pipx는 쓰지 마세요. 가상환경으로 직접 설치하는 게 훨씬 깔끔합니다.
+> ⚠️ **pipx 우여곡절 주의**: `brew install pipx`를 하면 Homebrew가 자동으로 `python@3.14`를 dependency로 끌고 옵니다. pipx는 쓰지 마세요. 가상환경으로 직접 설치하는 게 훨씬 깔끔합니다.
 
-> ⚠️ **pip 삽질 주의**: Homebrew Python 환경에서 `pip3 install`을 하면 `externally-managed-environment` 에러가 납니다. 반드시 가상환경(venv)을 만들어서 설치해야 합니다.
+> ⚠️ **pip 우여곡절 주의**: Homebrew Python 환경에서 `pip3 install`을 하면 `externally-managed-environment` 에러가 납니다. 반드시 가상환경(venv)을 만들어서 설치해야 합니다.
 
 ### jupyter-mcp-server 설치 (가상환경 방식)
 
@@ -80,7 +80,7 @@ docker run -d \
   --name ptgpu-claude \
   --gpus all \
   -p 8888:8888 \
-  -e JUPYTER_TOKEN=claudetoken123 \
+  -e JUPYTER_TOKEN=YOUR_TOKEN_HERE \
   myptgpu/cuda-jupyterlab-claude:1.0
 
 # jupyter-collaboration 설치
@@ -98,7 +98,7 @@ docker run -d \
   --name ptgpu-claude \
   --gpus all \
   -p 8888:8888 \
-  -e JUPYTER_TOKEN=claudetoken123 \
+  -e JUPYTER_TOKEN=YOUR_TOKEN_HERE \
   myptgpu/cuda-jupyterlab-claude:1.0
 ```
 
@@ -144,7 +144,7 @@ open -a TextEdit ~/Library/Application\ Support/Claude/claude_desktop_config.jso
       "command": "/Users/shongscience/.venvs/jupyter-mcp/bin/jupyter-mcp-server",
       "args": [
         "--jupyter-url", "http://localhost:8888",
-        "--jupyter-token", "claudetoken123",
+        "--jupyter-token", "YOUR_TOKEN_HERE",
         "--document-id", "test.ipynb"
       ]
     }
@@ -158,7 +158,7 @@ open -a TextEdit ~/Library/Application\ Support/Claude/claude_desktop_config.jso
 }
 ```
 
-> ⚠️ **삽질 주의**: `env`로 환경변수를 넘기는 방식(`SERVER_URL`, `TOKEN`)은 동작하지 않았습니다. 반드시 `args`로 옵션을 직접 넘겨야 합니다.
+> ⚠️ **우여곡절 주의**: `env`로 환경변수를 넘기는 방식(`SERVER_URL`, `TOKEN`)은 동작하지 않았습니다. 반드시 `args`로 옵션을 직접 넘겨야 합니다.
 
 ### Claude Desktop 재시작
 
@@ -188,7 +188,7 @@ ssh -fN -L 8888:localhost:8888 shong@210.219.33.32 -p 7774
 **4. 브라우저에서 작업할 노트북 열어두기**
 ```
 http://localhost:8888
-token: claudetoken123
+token: YOUR_TOKEN_HERE
 ```
 
 ---
